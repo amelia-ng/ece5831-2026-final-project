@@ -11,7 +11,7 @@
 ## Report and Slides
 
 - Report: https://drive.google.com/file/d/1dvpLiIwT1MRAMrkDy4dsz9PFYsIJkl-_/view?usp=sharing
-- Slides: https://docs.google.com/presentation/d/1ZZECCRJVZ3BMz0WCNJ1iY3ZsRFsJCvGQ/edit?usp=drive_link&ouid=113925491924111123658&rtpof=true&sd=true
+- Slides: https://docs.google.com/presentation/d/1ZZECCRJVZ3BMz0WCNJ1iY3ZsRFsJCvGQ/edit?usp=drive_link&ouid=113925491924111123658&rtpof=true&sd=true (download as .pptx for the best visualization).
 
 ## .IPYNB Files
 
