@@ -5,7 +5,7 @@
 
 ## Dataset
 
-- Dataset Repo: https://github.com/amelia-ng/drone-detection-fusion. It can also be found as dataset.zip file in this repo.
+- Dataset Repo: https://github.com/amelia-ng/drone-detection-fusion, or it can also be found in this Google Drive: https://drive.google.com/file/d/1W907uNCzhKMg-dBHW5UHYSh8iQcGqjDg/view?usp=sharing.
 - Dataset Paper: "Svanström F, Alonso-Fernandez F and Englund C. (2021). A Dataset for Multi-Sensor Drone Detection", https://www.sciencedirect.com/science/article/pii/S2352340921007976#!
 
 ## Report and Slides
